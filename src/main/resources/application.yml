@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:gaussdb://127.0.0.1:8000/baomidou
+    username: root
+    password: 123456
+    driver-class-name: com.huawei.gaussdb.jdbc.Driver
+
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+
+logging:
+  level:
+    root: info
+    com.baomidou.pagehelperdemo: debug
